@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLUE FFx</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(90deg,#001aff,#00b7ff);
+}
+
+header h1{
+    font-size:55px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+main{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+}
+
+.card{
+    background:#111;
+    border:2px solid #00aaff;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 0 20px #009dff;
+}
+
+.card h2{
+    color:#00c8ff;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+.preco{
+    font-size:45px;
+    color:#00e1ff;
+    text-align:center;
+    margin:25px 0;
+}
+
+.botao{
+    display:block;
+    width:100%;
+    text-align:center;
+    padding:18px;
+    margin-top:15px;
+    border-radius:10px;
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    background:#0077ff;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#00bfff;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#888;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>BLUE FFx</h1>
+<p>O melhor Pack de Sensibilidade</p>
+</header>
+
+<main>
+
+<div class="card">
+<h2>🔥 Sobre</h2>
+<p>
+Tenha mais precisão, rapidez e uma melhor experiência dentro do jogo.
+Nosso Pack de Sensi foi desenvolvido para facilitar sua jogabilidade.
+</p>
+</div>
+
+<div class="card">
+<h2>✅ Benefícios</h2>
+
+<ul>
+<li>Mais precisão</li>
+<li>Configuração otimizada</li>
+<li>Fácil de aplicar</li>
+<li>Atualizações frequentes</li>
+</ul>
+
+</div>
+
+<div class="preco">
+R$ --,--
+</div>
+
+<a href="#" class="botao">Comprar pelo WhatsApp</a>
+
+<a href="#" class="botao">Pagar via Pix</a>
+
+</main>
+
+<footer>
+© 2026 BLUE FFx
+</footer>
+
+</body>
+</html>
